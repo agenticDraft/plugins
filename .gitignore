@@ -9,3 +9,7 @@
 
 # Private working notes, never published
 .local-notes/
+
+# Artifact sources (published to claude.ai, not to the repo)
+.claude/artifacts/
+.playwright-mcp/
